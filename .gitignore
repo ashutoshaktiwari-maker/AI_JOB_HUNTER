@@ -1,0 +1,7 @@
+client_secret.json
+token.json
+.env
+venv/
+__pycache__/
+logs/
+
